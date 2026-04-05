@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Sensitive environment/credentials
+.env
+.env.*
+vnc_passwd
+vnc_socket
+Xauthority
+.X1-lock
+*.log
+
+# SSH and Cloud credentials
+*.pem
+*.key
+id_rsa
+.aws/
+.ssh/
