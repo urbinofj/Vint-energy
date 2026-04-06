@@ -1,0 +1,16 @@
+# Sensitive config
+.env*
+vnc_*
+Xauthority
+.X1-lock
+/tmp/desktop.*
+# Credentials
+*.pem
+*.key
+id_rsa
+.aws/
+.ssh/
+# Deps/Logs
+node_modules/
+.venv/
+*.log
