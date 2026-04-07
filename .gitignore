@@ -1,0 +1,26 @@
+# Deps/Build/Config
+node_modules/
+dist/
+build/
+__pycache__/
+.env*
+.aws/
+.ssh/
+
+# VNC/X11/Security
+vnc_passwd
+vnc_socket
+Xauthority
+.X1-lock
+.X11-unix/
+*.pem
+*.key
+id_rsa
+secrets.json
+
+# Logs/Temp
+*.log
+tmp/
+temp/
+*.tmp
+.DS_Store
