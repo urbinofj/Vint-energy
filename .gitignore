@@ -1,0 +1,19 @@
+# Secrets and Environment
+.env*
+node_modules/
+vnc_passwd
+vnc_socket
+Xauthority
+.X1-lock
+.X11-unix/
+
+# Credentials and Sensitive Files
+*.pem
+*.key
+id_rsa
+.aws/
+.ssh/
+
+# Logs and temporary files
+*.log
+desktop_log
