@@ -1,0 +1,21 @@
+# Secrets/Env
+.env*
+node_modules/
+vnc_passwd
+vnc_socket
+Xauthority
+# Artifacts
+.X1-lock
+.X11-unix/
+*.log
+desktop_log
+xvfb.log
+fluxbox.log
+x11vnc.log
+websockify.log
+# Keys
+*.pem
+*.key
+id_rsa
+.aws/
+.ssh/
