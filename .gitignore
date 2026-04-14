@@ -1,0 +1,11 @@
+# Security: Secrets and Environment
+.env*
+*.pem
+*.key
+id_rsa
+.aws/
+.ssh/
+
+# Security: Logs and Artifacts
+*.log
+node_modules/
