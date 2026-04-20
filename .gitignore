@@ -1,0 +1,14 @@
+# Secrets and Environment
+.env
+.env.*
+*.key
+*.pem
+
+# X11 and VNC security artifacts
+.Xauthority
+passwd
+vncpasswd
+.vnc/
+
+# Logs
+*.log
