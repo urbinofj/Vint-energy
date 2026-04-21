@@ -1,0 +1,18 @@
+# Secrets and sensitive files
+.env
+.env.*
+passwd
+vncpasswd
+*.pem
+*.key
+.Xauthority
+
+# Credentials and config
+.aws/
+.ssh/
+.netrc
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
