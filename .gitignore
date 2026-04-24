@@ -1,9 +1,0 @@
-# Secrets and Credentials
-.env
-*.key
-vnc_passwd
-.Xauthority
-
-# Environment and Logs
-*.log
-.vnc/
