@@ -1,0 +1,28 @@
+# Secrets and Credentials
+.env*
+*.pem
+*.key
+.ssh/
+.aws/
+passwd
+vnc_passwd
+
+# Virtual Desktop / X11 Artifacts
+.Xauthority
+.X1-lock
+.X11-unix/
+vnc_socket
+
+# Logs and Diagnostics
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies and Build Artifacts
+node_modules/
+dist/
+build/
+out/
+.next/
+.cache/
