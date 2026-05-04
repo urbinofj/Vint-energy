@@ -1,0 +1,30 @@
+# Secrets and Credentials
+.env*
+*.pem
+*.key
+id_rsa
+.aws/
+.ssh/
+
+# X11 and VNC session artifacts
+.Xauthority
+passwd
+vnc_passwd
+vncpasswd
+.vnc/
+.X1-lock
+.X11-unix/
+
+# Logs and transient data
+*.log
+desktop.log
+xvfb.log
+fluxbox.log
+x11vnc.log
+websockify.log
+
+# OS and IDE files
+.DS_Store
+.idea/
+.vscode/
+node_modules/
