@@ -1,0 +1,15 @@
+# Secrets
+.env*
+*.pem
+*.key
+id_rsa
+
+# X11/VNC
+.Xauthority
+vnc_passwd
+.vnc/
+.X1-lock
+.X11-unix/
+
+# Logs
+*.log
