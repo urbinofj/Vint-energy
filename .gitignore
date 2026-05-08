@@ -1,0 +1,30 @@
+# Secrets and Credentials
+.env*
+*.pem
+*.key
+id_rsa
+.aws/
+.ssh/
+
+# Virtual Desktop Artifacts
+.Xauthority
+passwd
+vnc_passwd
+vncpasswd
+.vnc/
+.X1-lock
+.X11-unix/
+
+# Environment and Application Logs
+*_log
+*.log
+xvfb.log
+fluxbox.log
+x11vnc.log
+websockify.log
+desktop.log
+
+# Dependencies and Build Artifacts
+node_modules/
+dist/
+build/
