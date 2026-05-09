@@ -1,0 +1,17 @@
+# Secrets and Credentials
+.env*
+*.pem
+*.key
+passwd
+vnc_passwd
+.Xauthority
+
+# Virtual Desktop Artifacts
+.vnc/
+*.log
+.X*-lock
+.X11-unix/
+
+# Environments
+node_modules/
+.DS_Store
