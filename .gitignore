@@ -1,0 +1,20 @@
+# Secrets
+.env*
+*.key
+*.pem
+id_rsa
+.aws/
+.ssh/
+passwd
+vnc_passwd
+vncpasswd
+.vnc/
+
+# X11 Artifacts
+.Xauthority
+.X1-lock
+.X11-unix/
+
+# Logs
+*.log
+node_modules/
