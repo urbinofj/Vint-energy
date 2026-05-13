@@ -9,12 +9,8 @@ passwd
 vnc_passwd
 vncpasswd
 .vnc/
-
-# X11 Artifacts
 .Xauthority
 .X1-lock
 .X11-unix/
-
-# Logs
 *.log
 node_modules/
