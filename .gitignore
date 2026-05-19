@@ -1,0 +1,20 @@
+# Secrets
+.env*
+*.pem
+*.key
+id_rsa
+.aws/
+.ssh/
+
+# Virtual Desktop & X11
+.Xauthority
+vnc_passwd
+passwd
+vncpasswd
+.vnc/
+.X*-lock
+.X11-unix/
+
+# Logs & Runtime
+*.log
+node_modules/
