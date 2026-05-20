@@ -1,0 +1,11 @@
+.env*
+*.pem
+*.key
+.Xauthority
+vnc_passwd
+passwd
+.vnc/
+.X*-lock
+.X11-unix/
+*.log
+node_modules/
