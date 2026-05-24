@@ -1,0 +1,15 @@
+.env*
+*.key
+*.pem
+id_rsa
+.aws/
+.ssh/
+passwd
+vnc_passwd
+vncpasswd
+.vnc/
+.Xauthority
+.X1-lock
+.X11-unix/
+*.log
+node_modules/
