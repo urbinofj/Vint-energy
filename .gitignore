@@ -1,0 +1,13 @@
+.env*
+*.pem
+*.key
+.Xauthority
+vnc_passwd
+.vnc/
+*.log
+node_modules/
+dist/
+.turbo/
+.vercel/
+.ssh/
+.aws/
