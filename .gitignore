@@ -1,0 +1,20 @@
+# Secrets
+.env*
+*.key
+*.pem
+.aws/
+.ssh/
+vnc_passwd
+
+# Virtual Desktop & X11
+.Xauthority
+.vnc/
+
+# Dependencies & Build
+node_modules/
+dist/
+.turbo/
+.vercel/
+
+# Logs & Temp
+*.log
