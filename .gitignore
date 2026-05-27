@@ -1,0 +1,18 @@
+# Secrets and Credentials
+.env*
+*.key
+*.pem
+vnc_passwd
+.vnc/
+.ssh/
+.aws/
+
+# X11 Artifacts
+.Xauthority
+
+# Logs and Build Artifacts
+*.log
+node_modules/
+dist/
+.turbo/
+.vercel/
