@@ -1,0 +1,16 @@
+# Secrets and sensitive data
+.env*
+*.pem
+*.key
+.aws/
+.ssh/
+# Virtual Desktop artifacts
+.Xauthority
+vnc_passwd
+.vnc/
+# Environment artifacts
+node_modules/
+dist/
+.turbo/
+# Logs
+*.log
