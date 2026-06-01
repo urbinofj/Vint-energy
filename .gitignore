@@ -1,0 +1,16 @@
+# Secrets
+.env*
+*.pem
+*.key
+.aws/
+.ssh/
+
+# Virtual Desktop
+.Xauthority
+vnc_passwd
+.vnc/
+
+# Build and Logs
+dist/
+node_modules/
+*.log
