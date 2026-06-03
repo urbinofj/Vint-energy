@@ -1,0 +1,17 @@
+# Secrets and credentials
+.env*
+*.pem
+*.key
+.aws/
+.ssh/
+
+# Virtual Desktop artifacts
+.Xauthority
+vnc_passwd
+.vnc/
+
+# Common patterns
+node_modules/
+dist/
+*.log
+.DS_Store
