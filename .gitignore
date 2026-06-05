@@ -1,0 +1,15 @@
+# Secrets
+.env*
+*.pem
+*.key
+.ssh/
+
+# VNC/X11
+.Xauthority
+vnc_passwd
+.vnc/
+
+# Temporary
+*.log
+node_modules/
+dist/
