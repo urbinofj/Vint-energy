@@ -1,0 +1,17 @@
+# Secrets and Keys
+.env*
+*.pem
+*.key
+.aws/
+.ssh/
+
+# Virtual Desktop / X11
+.Xauthority
+vnc_passwd
+.vnc/
+
+# General
+dist/
+node_modules/
+*.log
+.DS_Store
