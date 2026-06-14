@@ -1,0 +1,10 @@
+.env*
+*.key
+*.pem
+.vnc/
+vnc_passwd
+.Xauthority
+*.log
+node_modules/
+dist/
+.DS_Store
