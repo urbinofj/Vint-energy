@@ -1,0 +1,11 @@
+.env*
+*.log
+vnc_passwd
+.Xauthority
+node_modules/
+dist/
+.DS_Store
+*.key
+*.pem
+.ssh/
+.aws/
