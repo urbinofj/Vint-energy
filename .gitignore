@@ -1,0 +1,8 @@
+.env*
+*.key
+*.pem
+vnc_passwd
+.Xauthority
+node_modules/
+dist/
+*.log
